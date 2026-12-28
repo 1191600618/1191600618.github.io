@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img">
+  <title>Dynamic self-attention and adaptive feature fusion for brain tumor detection</title>
+  <rect width="600" height="360" fill="#fff"/>
+  <g font-family="Arial, sans-serif" font-size="23" fill="#193748">
+    <defs>
+      <g id="brain">
+        <path d="M-3-87Q-28-102-43-76Q-66-70-67-41Q-89-20-76 8Q-86 40-60 56Q-55 84-27 83Q-17 96-3 83Z" fill="#dfebf3" stroke="#456684" stroke-width="4"/>
+        <path d="M-42-75Q-27-72-29-54T-13-29M-66-40Q-53-49-41-33T-49-7Q-69 0-56 19M-4-13Q-28-22-29 5T-11 39M-60 55Q-49 33-33 48T-29 79" stroke="#80a1b5" stroke-width="5" fill="none" stroke-linecap="round"/>
+      </g>
+      <pattern id="cells" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#fff" stroke-width="4"/></pattern>
+    </defs>
+    <text x="300" y="40" text-anchor="middle" font-size="30" font-weight="bold">YOLO-DCS</text>
+    <path d="M20 58H580" stroke="#b4c9ce" stroke-width="2"/>
+    <g transform="translate(96 179)"><use href="#brain"/><use href="#brain" transform="scale(-1 1)"/></g>
+    <g transform="translate(245 123)">
+      <rect width="120" height="120" fill="#dbe7f1"/>
+      <path d="M24 0H72V24H96V72H48V48H24Z" fill="#78b1bd"/>
+      <path d="M48 24H96V48H72V72H48Z" fill="#267577"/>
+      <path d="M0 72H24V96H0ZM72 96H96V120H72Z" fill="#9bbecf"/>
+      <rect width="120" height="120" fill="url(#cells)"/>
+    </g>
+    <path d="M186 182H228M380 182H422" stroke="#456684" stroke-width="4"/>
+    <path d="M216 172L230 182L216 192M410 172L424 182L410 192" fill="#456684"/>
+    <g transform="translate(509 178) scale(.91)"><use href="#brain"/><use href="#brain" transform="scale(-1 1)"/>
+      <path d="M23-18C4-35 17-64 40-53C62-57 65-19 45-22Q35-12 23-18" fill="#b54c55"/>
+      <rect x="6" y="-66" width="62" height="62" stroke="#98283a" stroke-width="4" fill="none"/>
+    </g>
+    <g text-anchor="middle"><text x="96" y="312">Brain image</text>
+      <text x="305" y="287">Dynamic attention</text><text x="305" y="316">+ adaptive fusion</text>
+      <text x="509" y="294">Tumor</text><text x="509" y="322">detection</text>
+    </g>
+  </g>
+</svg>

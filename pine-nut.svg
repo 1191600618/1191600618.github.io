@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img">
+  <title>Detection metrics for YOLOv8-PMP on Jetson Nano</title>
+  <rect width="600" height="360" fill="#fff"/>
+  <g font-family="Arial, sans-serif" font-size="23" fill="#193748">
+    <text x="14" y="38" font-size="30" font-weight="bold">YOLOv8-PMP</text>
+    <text x="585" y="38" text-anchor="end" fill="#44716e">NVIDIA Jetson Nano</text>
+    <path d="M14 58H586" stroke="#b4c9ce" stroke-width="2"/>
+    <g text-anchor="end">
+      <text x="151" y="108">Precision</text>
+      <text x="151" y="166">Recall</text>
+      <text x="151" y="224">mAP50</text>
+      <text x="151" y="282">mAP50–95</text>
+    </g>
+    <g stroke-width="28">
+      <path d="M168 100h332M168 158h332M168 216h332M168 274h332" stroke="#e8eef0"/>
+      <path d="M168 100h310.42M168 158h288.508" stroke="#207f77"/>
+      <path d="M168 216h309.756M168 274h217.792" stroke="#365985"/>
+    </g>
+    <g text-anchor="end" font-weight="bold">
+      <text x="586" y="108">93.5%</text><text x="586" y="166">86.9%</text>
+      <text x="586" y="224">93.3%</text><text x="586" y="282">65.6%</text>
+    </g>
+    <path d="M14 307H586" stroke="#b4c9ce" stroke-width="2"/>
+    <text x="14" y="342">Average latency</text>
+    <text x="586" y="342" text-anchor="end" font-weight="bold">31.4 ms / image</text>
+  </g>
+</svg>
